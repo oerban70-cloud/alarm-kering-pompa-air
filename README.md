@@ -19,7 +19,7 @@ Alat ini hanya memantau aliran. Ia tidak menyentuh listrik PLN,
 tidak menyalakan atau mematikan pompa, dan tidak memperbaiki
 penyebab air tidak naik.
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/_OCCAz3qhh4
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Skema
