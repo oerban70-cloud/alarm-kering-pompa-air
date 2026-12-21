@@ -12,8 +12,8 @@
  * Alat ini hanya memantau. Ia tidak menyentuh PLN, tidak menyalakan
  * atau mematikan pompa, dan tidak memperbaiki penyebab air tidak naik.
  *
+ * Video YouTube (Short): https://youtube.com/shorts/_OCCAz3qhh4
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
- * (link video YouTube diisi setelah upload)
  *
  * Wiring:
  *   YF-S201  VCC -> 5V, GND -> GND,
