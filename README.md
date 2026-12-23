@@ -20,6 +20,7 @@ tidak menyalakan atau mematikan pompa, dan tidak memperbaiki
 penyebab air tidak naik.
 
 Video YouTube (Short): https://youtube.com/shorts/_OCCAz3qhh4
+Video YouTube (tutorial lengkap): https://www.youtube.com/watch?v=8b1QyIXwnOM
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Skema
